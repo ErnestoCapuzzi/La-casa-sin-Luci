@@ -1,0 +1,14 @@
+LA CASA SIN LUCI - ANVERSO
+
+1. Descargá el ZIP.
+2. Extraé todo en una carpeta.
+3. Hacé doble clic en La_casa_sin_Luci_ABRIR.html.
+4. Elegí Chrome o Edge si Windows te lo pregunta.
+
+No necesitás instalar programas.
+Las tipografías y el ambiente 3D opcional pueden requerir internet.
+La historia y su lectura permanecen disponibles sin conexión.
+
+Si el navegador abre una ventana en blanco, podés abrir PowerShell dentro de la carpeta y ejecutar:
+   python -m http.server 8000
+Luego abrir en Chrome: http://localhost:8000/La_casa_sin_Luci_ABRIR.html
